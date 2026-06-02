@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>등산메이트 - 산정담소</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    ul { list-style-type: none; }
+    body { font-family: "Apple SD Gothic Neo", "맑은 고딕", "돋움"; font-size: 100%; color: #333333; }
+    
+    [class*="c_"] { float: left; padding: 10px; width: 100%; }
+    @media only screen and (min-width: 600px) {
+      .c_m1 { width: 8.33%; } .c_m2 { width: 16.66%; } .c_m3 { width: 25%; } .c_m4 { width: 33.33%; }
+      .c_m5 { width: 41.66%; } .c_m6 { width: 50%; } .c_m7 { width: 58.33%; } .c_m8 { width: 66.66%; }
+      .c_m9 { width: 75%; } .c_m10 { width: 83.33%; } .c_m11 { width: 91.66%; } .c_m12 { width: 100%; }
+    }
+    @media only screen and (min-width: 768px) {
+      .c_1 { width: 8.33%; } .c_2 { width: 16.66%; } .c_3 { width: 25%; } .c_4 { width: 33.33%; }
+      .c_5 { width: 41.66%; } .c_6 { width: 50%; } .c_7 { width: 58.33%; } .c_8 { width: 66.66%; }
+      .c_9 { width: 75%; } .c_10 { width: 83.33%; } .c_11 { width: 91.66%; } .c_12 { width: 100%; }
+    }
+    
+    header { height: 80px; padding: 20px; background-color: #2c5e3b; }
+    header h1 { color: #ffffff; font-size: 1.5em; }
+    
+    nav#menu ul { margin-top: 5px; }
+    nav#menu li { margin-bottom: 5px; }
+    nav#menu a { display: block; padding: 10px; color: #ffffff; text-decoration: none; background-color: #418254; cursor: pointer; }
+    nav#menu li.active a { background-color: #2c5e3b; font-weight: bold; }
+    nav#menu a:hover { background-color: #559c69; }
+    
+    section#main { padding: 15px; }
+    section#main h1 { font-size: 1.5em; margin-bottom: 10px; }
+    section#main p { padding: 5px; font-size: 0.95em; line-height: 140%; }
+    
+    .board-table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.9em; }
+    .board-table th, .board-table td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+    .board-table th { background-color: #edf5ef; }
+    
+    aside#sidebar { padding: 15px; background-color: #f4f9f5; border-left: 2px solid #e2eee4; }
+    aside#sidebar h3 { font-size: 1.2em; color: #2c5e3b; margin-bottom: 10px; border-bottom: 1px solid #2c5e3b; padding-bottom: 5px; }
+    aside#sidebar ul { margin-top: 10px; }
+    aside#sidebar li { font-size: 0.9em; padding: 5px 0; color: #555555; }
+    
+    footer { height: 60px; padding: 10px; clear: both; text-align: center; background-color: #eeeeee; }
+  </style>
+</head>
+<body>
+  <header class="c_12">
+    <h1>등산메이트 (HikingMate)</h1>
+  </header>
+  
+  <nav id="menu" class="c_m3 c_2">
+    <ul>
+      <li><a href="index.html">코스안내</a></li>
+      <li><a href="bbb.html">장비추천</a></li>
+      <li><a href="ccc.html">현장스케치</a></li>
+      <li><a href="ddd.html">동행신청</a></li>
+      <li class="active"><a href="eee.html">산정담소</a></li>
+    </ul>
+  </nav>
+
+  <section id="main" class="c_m9 c_7">
+    <h1>산정담소</h1>
+    <p>등산 후기, 일상적인 이야기, 질문과 답변 등을 자유롭게 나누는 유저 중심의 소통 공간입니다.</p>
+    <table class="board-table">
+      <thead>
+        <tr>
+          <th>제목</th>
+          <th>작성자</th>
+          <th>등록일</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>[오운완] 오늘 주말 인왕산 정상 인증샷 공유합니다!</td>
+          <td>산다람쥐</td>
+          <td>05-26</td>
+        </tr>
+        <tr>
+          <td>[맛집정보] 아차산 하산 후 꼭 가야 하는 손두부집 추천</td>
+          <td>하이커99</td>
+          <td>05-25</td>
+        </tr>
+        <tr>
+          <td>[질문] 초보자 여름 산행 시 등산 가방 몇 리터가 적당할까요?</td>
+          <td>등산초보</td>
+          <td>05-24</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <aside id="sidebar" class="c_m12 c_3">
+    <h3>실시간 인기 글</h3>
+    <ul>
+      <li>• [추천] 야간 산행 필수 준비물 리스트</li>
+      <li>• 관악산 연주대 최단코스 요약</li>
+      <li>• 이번 주말 날씨 및 산행 가능 여부</li>
+    </ul>
+    <br>
+    <h3>커뮤니티 수칙</h3>
+    <ul>
+      <li>• 타인에 대한 비방 및 욕설 금지</li>
+      <li>• 산행 시 쓰레기 되가져오기 캠페인</li>
+      <li>• 홍보성 도배 게시물 제재 안내</li>
+    </ul>
+  </aside>
+
+  <footer class="c_12">COPYRIGHT(C) 등산메이트 All Rights Reserved.</footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>등산메이트 - 현장스케치</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    ul { list-style-type: none; }
+    body { font-family: "Apple SD Gothic Neo", "맑은 고딕", "돋움"; font-size: 100%; color: #333333; }
+    
+    [class*="c_"] { float: left; padding: 10px; width: 100%; }
+    @media only screen and (min-width: 600px) {
+      .c_m1 { width: 8.33%; } .c_m2 { width: 16.66%; } .c_m3 { width: 25%; } .c_m4 { width: 33.33%; }
+      .c_m5 { width: 41.66%; } .c_m6 { width: 50%; } .c_m7 { width: 58.33%; } .c_m8 { width: 66.66%; }
+      .c_m9 { width: 75%; } .c_m10 { width: 83.33%; } .c_m11 { width: 91.66%; } .c_m12 { width: 100%; }
+    }
+    @media only screen and (min-width: 768px) {
+      .c_1 { width: 8.33%; } .c_2 { width: 16.66%; } .c_3 { width: 25%; } .c_4 { width: 33.33%; }
+      .c_5 { width: 41.66%; } .c_6 { width: 50%; } .c_7 { width: 58.33%; } .c_8 { width: 66.66%; }
+      .c_9 { width: 75%; } .c_10 { width: 83.33%; } .c_11 { width: 91.66%; } .c_12 { width: 100%; }
+    }
+    
+    header { height: 80px; padding: 20px; background-color: #2c5e3b; }
+    header h1 { color: #ffffff; font-size: 1.5em; }
+    
+    nav#menu ul { margin-top: 5px; }
+    nav#menu li { margin-bottom: 5px; }
+    nav#menu a { display: block; padding: 10px; color: #ffffff; text-decoration: none; background-color: #418254; cursor: pointer; }
+    nav#menu li.active a { background-color: #2c5e3b; font-weight: bold; }
+    nav#menu a:hover { background-color: #559c69; }
+    
+    section#main { padding: 15px; }
+    section#main h1 { font-size: 1.5em; margin-bottom: 10px; }
+    section#main p { padding: 5px; font-size: 0.95em; line-height: 140%; }
+    .sub-title { font-weight: bold; color: #2c5e3b; margin-top: 15px; }
+    
+    .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; background: #000; margin-top: 10px; }
+    .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    
+    aside#photos { padding: 15px; background-color: #f4f9f5; border-left: 2px solid #e2eee4; }
+    aside#photos h4 { font-size: 1.2em; color: #2c5e3b; margin-bottom: 10px; border-bottom: 1px solid #2c5e3b; padding-bottom: 5px; }
+    aside#photos img { width: 100%; height: auto; display: block; border: 1px solid #dddddd; }
+    aside#photos li { margin: 10px 0 0 0; }
+    
+    footer { height: 60px; padding: 10px; clear: both; text-align: center; background-color: #eeeeee; }
+  </style>
+</head>
+<body>
+  <header class="c_12">
+    <h1>등산메이트 (HikingMate)</h1>
+  </header>
+  
+  <nav id="menu" class="c_m3 c_2">
+    <ul>
+      <li><a href="index.html">코스안내</a></li>
+      <li><a href="bbb.html">장비추천</a></li>
+      <li class="active"><a href="ccc.html">현장스케치</a></li>
+      <li><a href="ddd.html">동행신청</a></li>
+      <li><a href="eee.html">산정담소</a></li>
+    </ul>
+  </nav>
+
+  <section id="main" class="c_m9 c_7">
+    <h1>현장스케치</h1>
+    <p>글과 사진만으로는 느끼기 어려운 생생한 등산 현장의 분위기를 미디어 자료로 전달합니다.</p>
+    <p class="sub-title">• 추천 등산 브이로그 영상</p>
+    <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/Gax4SZYpUxM" allowfullscreen title="추천 등산 브이로그 영상"></iframe>
+    </div>
+  </section>
+
+  <aside id="photos" class="c_m12 c_3">
+    <h4>현장 갤러리</h4>
+    <ul>
+      <li><img src="cho2.png" alt="현장 사진 2"></li>
+      <li><img src="cho1.png" alt="현장 사진 1"></li>
+    </ul>
+  </aside>
+
+  <footer class="c_12">COPYRIGHT(C) 등산메이트 All Rights Reserved.</footer>
+</body>
+</html>

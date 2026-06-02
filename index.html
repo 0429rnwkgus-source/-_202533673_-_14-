@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>등산메이트 - 코스안내</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    ul { list-style-type: none; }
+    body { font-family: "Apple SD Gothic Neo", "맑은 고딕", "돋움"; font-size: 100%; color: #333333; }
+    
+    [class*="c_"] { float: left; padding: 10px; width: 100%; }
+    @media only screen and (min-width: 600px) {
+      .c_m1 { width: 8.33%; } .c_m2 { width: 16.66%; } .c_m3 { width: 25%; } .c_m4 { width: 33.33%; }
+      .c_m5 { width: 41.66%; } .c_m6 { width: 50%; } .c_m7 { width: 58.33%; } .c_m8 { width: 66.66%; }
+      .c_m9 { width: 75%; } .c_m10 { width: 83.33%; } .c_m11 { width: 91.66%; } .c_m12 { width: 100%; }
+    }
+    @media only screen and (min-width: 768px) {
+      .c_1 { width: 8.33%; } .c_2 { width: 16.66%; } .c_3 { width: 25%; } .c_4 { width: 33.33%; }
+      .c_5 { width: 41.66%; } .c_6 { width: 50%; } .c_7 { width: 58.33%; } .c_8 { width: 66.66%; }
+      .c_9 { width: 75%; } .c_10 { width: 83.33%; } .c_11 { width: 91.66%; } .c_12 { width: 100%; }
+    }
+    
+    header { height: 80px; padding: 20px; background-color: #2c5e3b; }
+    header h1 { color: #ffffff; font-size: 1.5em; }
+    
+    nav#menu ul { margin-top: 5px; }
+    nav#menu li { margin-bottom: 5px; }
+    nav#menu a { display: block; padding: 10px; color: #ffffff; text-decoration: none; background-color: #418254; cursor: pointer; }
+    nav#menu li.active a { background-color: #2c5e3b; font-weight: bold; }
+    nav#menu a:hover { background-color: #559c69; }
+    
+    section#main { padding: 15px; }
+    section#main h1 { font-size: 1.5em; margin-bottom: 10px; }
+    section#main p { padding: 5px; font-size: 0.95em; line-height: 140%; }
+    .sub-title { font-weight: bold; color: #2c5e3b; margin-top: 15px; }
+    .course-img { max-width: 100%; height: auto; margin-top: 5px; display: block; }
+    
+    aside#sidebar { padding: 15px; background-color: #f4f9f5; border-left: 2px solid #e2eee4; }
+    aside#sidebar h3 { font-size: 1.2em; color: #2c5e3b; margin-bottom: 10px; border-bottom: 1px solid #2c5e3b; padding-bottom: 5px; }
+    aside#sidebar ul { margin-top: 10px; }
+    aside#sidebar li { font-size: 0.9em; padding: 5px 0; color: #555555; }
+    
+    footer { height: 60px; padding: 10px; clear: both; text-align: center; background-color: #eeeeee; }
+  </style>
+</head>
+<body>
+  <header class="c_12">
+    <h1>등산메이트 (HikingMate)</h1>
+  </header>
+  
+  <nav id="menu" class="c_m3 c_2">
+    <ul>
+      <li class="active"><a href="index.html">코스안내</a></li>
+      <li><a href="bbb.html">장비추천</a></li>
+      <li><a href="ccc.html">현장스케치</a></li>
+      <li><a href="ddd.html">동행신청</a></li>
+      <li><a href="eee.html">산정담소</a></li>
+    </ul>
+  </nav>
+
+  <section id="main" class="c_m9 c_7">
+    <h1>코스안내</h1>
+    <p>최근 증가하는 2030 청년층과 초보 등산가들이 서울근교의 산을 안전하게 즐길 수 있도록 핵심적인 최적의 코스 정보들을 제공합니다.</p>
+    <p class="sub-title">[초급] 인왕산 둘레길</p>
+    <p>소요시간 1시간 30분 내외. 경복궁역과 연계되어 찾아가기 쉬우며 야간 산행지로 인기가 높습니다.</p>
+    <img src="bb.png" class="course-img" alt="인왕산 둘레길 코스">
+    <p class="sub-title">[초급] 아차산 가벼운 종주</p>
+    <p>소요시간 2시간 내외. 아차산역과 연계되며 경사가 아주 완만하여 등산 입문자용으로 최적입니다.</p>
+    <img src="aa.png" class="course-img" alt="아차산 코스">
+  </section>
+
+  <aside id="sidebar" class="c_m12 c_3">
+    <h3>산행 정보 센터</h3>
+    <p style="font-size: 0.9em; font-weight: bold; color: #ff5555;">⚠️ 안전 산행 주의보</p>
+    <ul>
+      <li>• 갑작스러운 기온 변화 대비 바람막이 지참</li>
+      <li>• 하산 시 무릎 보호대 착용 권장</li>
+      <li>• 지정된 등산로 외 출입 금지</li>
+    </ul>
+    <br>
+    <h3>실시간 인기 명산</h3>
+    <ul>
+      <li>1. 북한산 백운대</li>
+      <li>2. 인왕산 치마바위</li>
+      <li>3. 아차산 해맞이광장</li>
+    </ul>
+  </aside>
+
+  <footer class="c_12">COPYRIGHT(C) 등산메이트 All Rights Reserved.</footer>
+</body>
+</html>

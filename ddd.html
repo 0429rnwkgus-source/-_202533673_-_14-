@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>등산메이트 - 동행신청</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    ul { list-style-type: none; }
+    body { font-family: "Apple SD Gothic Neo", "맑은 고딕", "돋움"; font-size: 100%; color: #333333; }
+    
+    [class*="c_"] { float: left; padding: 10px; width: 100%; }
+    @media only screen and (min-width: 600px) {
+      .c_m1 { width: 8.33%; } .c_m2 { width: 16.66%; } .c_m3 { width: 25%; } .c_m4 { width: 33.33%; }
+      .c_m5 { width: 41.66%; } .c_m6 { width: 50%; } .c_m7 { width: 58.33%; } .c_m8 { width: 66.66%; }
+      .c_m9 { width: 75%; } .c_m10 { width: 83.33%; } .c_m11 { width: 91.66%; } .c_m12 { width: 100%; }
+    }
+    @media only screen and (min-width: 768px) {
+      .c_1 { width: 8.33%; } .c_2 { width: 16.66%; } .c_3 { width: 25%; } .c_4 { width: 33.33%; }
+      .c_5 { width: 41.66%; } .c_6 { width: 50%; } .c_7 { width: 58.33%; } .c_8 { width: 66.66%; }
+      .c_9 { width: 75%; } .c_10 { width: 83.33%; } .c_11 { width: 91.66%; } .c_12 { width: 100%; }
+    }
+    
+    header { height: 80px; padding: 20px; background-color: #2c5e3b; }
+    header h1 { color: #ffffff; font-size: 1.5em; }
+    
+    nav#menu ul { margin-top: 5px; }
+    nav#menu li { margin-bottom: 5px; }
+    nav#menu a { display: block; padding: 10px; color: #ffffff; text-decoration: none; background-color: #418254; cursor: pointer; }
+    nav#menu li.active a { background-color: #2c5e3b; font-weight: bold; }
+    nav#menu a:hover { background-color: #559c69; }
+    
+    section#main { padding: 15px; }
+    section#main h1 { font-size: 1.5em; margin-bottom: 10px; }
+    section#main p { padding: 5px; font-size: 0.95em; line-height: 140%; }
+    
+    .join-table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 0.9em; }
+    .join-table th, .join-table td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+    .join-table th { background-color: #edf5ef; }
+    
+    aside#sidebar { padding: 15px; background-color: #f4f9f5; border-left: 2px solid #e2eee4; }
+    aside#sidebar h3 { font-size: 1.2em; color: #2c5e3b; margin-bottom: 10px; border-bottom: 1px solid #2c5e3b; padding-bottom: 5px; }
+    aside#sidebar ul { margin-top: 10px; }
+    aside#sidebar li { font-size: 0.9em; padding: 5px 0; color: #555555; }
+    
+    footer { height: 60px; padding: 10px; clear: both; text-align: center; background-color: #eeeeee; }
+  </style>
+</head>
+<body>
+  <header class="c_12">
+    <h1>등산메이트 (HikingMate)</h1>
+  </header>
+  
+  <nav id="menu" class="c_m3 c_2">
+    <ul>
+      <li><a href="index.html">코스안내</a></li>
+      <li><a href="bbb.html">장비추천</a></li>
+      <li><a href="ccc.html">현장스케치</a></li>
+      <li class="active"><a href="ddd.html">동행신청</a></li>
+      <li><a href="eee.html">산정담소</a></li>
+    </ul>
+  </nav>
+
+  <section id="main" class="c_m9 c_7">
+    <h1>동행신청</h1>
+    <p>혼자 등산하기 부담스럽거나 새로운 사람들과 함께 오르고 싶을 때 약속을 잡는 참여형 공간입니다.</p>
+    <table class="join-table">
+      <thead>
+        <tr>
+          <th>목적지</th>
+          <th>모집 내용 및 일시</th>
+          <th>만남 장소</th>
+          <th>인원</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>아차산 (초급)</td>
+          <td>산린이 속도에 맞춰 쉬엄쉬엄 가요. 토요일 오전 10시</td>
+          <td>아차산역 2번출구</td>
+          <td>3 / 5 명</td>
+        </tr>
+        <tr>
+          <td>관악산 (중급)</td>
+          <td>깔딱고개 거쳐 연주대 정상 크루. 일요일 오전 9시</td>
+          <td>서울대입구역 3번출구</td>
+          <td>5 / 8 명</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <aside id="sidebar" class="c_m12 c_3">
+    <h3>신청 시 주의사항</h3>
+    <ul>
+      <li>• 연락 가능한 메신저나 연락처를 남겨주세요.</li>
+      <li>• 약속 시간 최소 10분 전에는 도착해 주시기 바랍니다.</li>
+      <li>• 개인행동은 자제하고 대장의 리드에 잘 따라주세요.</li>
+    </ul>
+    <br>
+    <h3>최근 마감된 동행</h3>
+    <ul>
+      <li>• 북한산 백운대 코스 (마감)</li>
+      <li>• 인왕산 둘레길 산책 (마감)</li>
+      <li>• 도봉산 신선대 정복 (마감)</li>
+    </ul>
+  </aside>
+
+  <footer class="c_12">COPYRIGHT(C) 등산메이트 All Rights Reserved.</footer>
+</body>
+</html>

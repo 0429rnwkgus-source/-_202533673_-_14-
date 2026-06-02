@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>등산메이트 - 장비추천</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    ul { list-style-type: none; }
+    body { font-family: "Apple SD Gothic Neo", "맑은 고딕", "돋움"; font-size: 100%; color: #333333; }
+    
+    [class*="c_"] { float: left; padding: 10px; width: 100%; }
+    @media only screen and (min-width: 600px) {
+      .c_m1 { width: 8.33%; } .c_m2 { width: 16.66%; } .c_m3 { width: 25%; } .c_m4 { width: 33.33%; }
+      .c_m5 { width: 41.66%; } .c_m6 { width: 50%; } .c_m7 { width: 58.33%; } .c_m8 { width: 66.66%; }
+      .c_m9 { width: 75%; } .c_m10 { width: 83.33%; } .c_m11 { width: 91.66%; } .c_m12 { width: 100%; }
+    }
+    @media only screen and (min-width: 768px) {
+      .c_1 { width: 8.33%; } .c_2 { width: 16.66%; } .c_3 { width: 25%; } .c_4 { width: 33.33%; }
+      .c_5 { width: 41.66%; } .c_6 { width: 50%; } .c_7 { width: 58.33%; } .c_8 { width: 66.66%; }
+      .c_9 { width: 75%; } .c_10 { width: 83.33%; } .c_11 { width: 91.66%; } .c_12 { width: 100%; }
+    }
+    
+    header { height: 80px; padding: 20px; background-color: #2c5e3b; }
+    header h1 { color: #ffffff; font-size: 1.5em; }
+    
+    nav#menu ul { margin-top: 5px; }
+    nav#menu li { margin-bottom: 5px; }
+    nav#menu a { display: block; padding: 10px; color: #ffffff; text-decoration: none; background-color: #418254; cursor: pointer; }
+    nav#menu li.active a { background-color: #2c5e3b; font-weight: bold; }
+    nav#menu a:hover { background-color: #559c69; }
+    
+    section#main { padding: 15px; }
+    section#main h1 { font-size: 1.5em; margin-bottom: 10px; }
+    section#main p { padding: 5px; font-size: 0.95em; line-height: 140%; }
+    .sub-title { font-weight: bold; color: #2c5e3b; margin-top: 15px; }
+    .notice-box { background-color: #f9f9f9; border: 1px solid #dddddd; padding: 10px; margin-top: 15px; font-size: 0.9em; font-weight: bold; }
+    .item-img { max-width: 100%; height: auto; margin-top: 5px; display: block; }
+    
+    aside#sidebar { padding: 15px; background-color: #f4f9f5; border-left: 2px solid #e2eee4; }
+    aside#sidebar h3 { font-size: 1.2em; color: #2c5e3b; margin-bottom: 10px; border-bottom: 1px solid #2c5e3b; padding-bottom: 5px; }
+    aside#sidebar ul { margin-top: 10px; }
+    aside#sidebar li { font-size: 0.9em; padding: 5px 0; color: #555555; }
+    
+    footer { height: 60px; padding: 10px; clear: both; text-align: center; background-color: #eeeeee; }
+  </style>
+</head>
+<body>
+  <header class="c_12">
+    <h1>등산메이트 (HikingMate)</h1>
+  </header>
+  
+  <nav id="menu" class="c_m3 c_2">
+    <ul>
+      <li><a href="index.html">코스안내</a></li>
+      <li class="active"><a href="bbb.html">장비추천</a></li>
+      <li><a href="ccc.html">현장스케치</a></li>
+      <li><a href="ddd.html">동행신청</a></li>
+      <li><a href="eee.html">산정담소</a></li>
+    </ul>
+  </nav>
+
+  <section id="main" class="c_m9 c_7">
+    <h1>장비추천</h1>
+    <p>안전하고 즐거운 산행을 위해 등산 입문자가 기본적으로 갖춰야 할 필수 장비 실사용 후기입니다.</p>
+    <p class="sub-title">경량 카본 등산 스틱</p>
+    <p>내구성이 탄탄해서 하산할 때 무릎에 가해지는 하중을 확실히 줄여줍니다.</p>
+    <img src="stick.png" class="item-img" alt="등산 스틱">
+    <p class="sub-title">방수 고어텍스 등산 모자</p>
+    <p>햇빛 가리개 챙이 넓어서 자외선 차단에 직방입니다.</p>
+    <img src="hat.png" class="item-img" alt="등산 모자">
+    <p class="sub-title">미끄럼 방지 로우컷 등산화</p>
+    <p>접지력이 우수한 아웃솔 덕분에 바위산 and 거친 흙길에서도 미끄러지지 않습니다.</p>
+    <img src="shoe.png" class="item-img" alt="등산화">
+    <div class="notice-box">
+      ※ 안내: 추천 장비의 상세 정보나 구매 링크를 원하시는 분은 개인 메신저를 이용하여 문의해 주시기 바랍니다.
+    </div>
+  </section>
+
+  <aside id="sidebar" class="c_m12 c_3">
+    <h3>장비 관리 꿀팁</h3>
+    <ul>
+      <li>• <strong>등산화:</strong> 하산 후 흙을 털고 그늘에서 건조하여 보관하세요.</li>
+      <li>• <strong>등산스틱:</strong> 사용 후 마디를 분리해 습기를 닦아주면 녹이 슬지 않습니다.</li>
+      <li>• <strong>기능성 의류:</strong> 섬유유연제 사용은 고어텍스 기능을 떨어뜨립니다.</li>
+    </ul>
+    <br>
+    <h3>초보자 체크리스트</h3>
+    <ul>
+      <li>☐ 등산화 및 두꺼운 양말</li>
+      <li>☐ 충분한 수분 (생수/이온음료)</li>
+      <li>☐ 간단한 행동식 (초콜릿 등)</li>
+      <li>☐ 스마트폰 보조 배터리</li>
+    </ul>
+  </aside>
+
+  <footer class="c_12">COPYRIGHT(C) 등산메이트 All Rights Reserved.</footer>
+</body>
+</html>
